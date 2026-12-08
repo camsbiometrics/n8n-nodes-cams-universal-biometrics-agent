@@ -1,0 +1,33 @@
+{
+	"node": "n8n-nodes-cams-universal-biometrics-agent.camsBiometrics",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": [
+		"Productivity",
+		"Data & Storage"
+	],
+	"alias": [
+		"Cams",
+		"Cams Biometrics",
+		"Cams Agent",
+		"Universal Biometrics Agent",
+		"biometric",
+		"attendance",
+		"punch",
+		"fingerprint",
+		"face",
+		"access control"
+	],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/camsbiometrics/n8n-nodes-cams-universal-biometrics-agent#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/camsbiometrics/n8n-nodes-cams-universal-biometrics-agent#readme"
+			}
+		]
+	}
+}

@@ -1,0 +1,65 @@
+{
+	"name": "n8n-nodes-cams-universal-biometrics-agent",
+	"version": "0.1.0",
+	"description": "Universal Biometrics Agent for n8n, powered by Cams Biometrics: read attendance logs, manage device users, check device health, open doors and receive real-time punches from any biometric attendance machine.",
+	"license": "MIT",
+	"homepage": "https://github.com/camsbiometrics/n8n-nodes-cams-universal-biometrics-agent#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"universal biometrics agent",
+		"cams",
+		"cams biometrics",
+		"cams agent",
+		"biometric",
+		"attendance",
+		"time attendance",
+		"access control"
+	],
+	"author": {
+		"name": "Cams Biometrics",
+		"email": "support@camsbiometrics.com",
+		"url": "https://camsbiometrics.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/camsbiometrics/n8n-nodes-cams-universal-biometrics-agent.git"
+	},
+	"bugs": {
+		"url": "https://github.com/camsbiometrics/n8n-nodes-cams-universal-biometrics-agent/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/CamsBiometricsApi.credentials.js",
+			"dist/credentials/CamsBiometricsOAuth2Api.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/CamsBiometrics/CamsBiometrics.node.js",
+			"dist/nodes/CamsBiometricsTrigger/CamsBiometricsTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.5.4",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^21.1.0",
+		"typescript": "5.9.2"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
